@@ -250,6 +250,10 @@ section { padding: 64px 0; }
 .callout p { margin: 0; color: var(--text); }
 .page-illustration { width: 180px; margin: 0 auto 12px; }
 
+.studio-card { text-align: center; max-width: 640px; margin-inline: auto; }
+.studio-card p { margin: 0; color: var(--text-muted); font-size: 1.05rem; }
+.studio-card strong { color: var(--text); }
+
 /* ── Footer ─────────────────────────────────────────────── */
 .site-footer {
   border-top: 1px solid var(--border);
